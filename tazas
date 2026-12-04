@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ediciones Especiales | Henry Wheels</title>
+<link rel="icon" href="logo.jpeg">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#0b0e14;color:#fff;overflow-x:hidden;background-image:linear-gradient(rgba(9,11,16,.86),rgba(9,11,16,.93)),url('fondo-garaje.jpeg'),url('fondo-garaje.jpg');background-size:cover;background-position:center;background-attachment:scroll}
+a{text-decoration:none;cursor:pointer}
+.rain{position:fixed;inset:0;pointer-events:none;z-index:99;overflow:hidden}
+.flag{position:absolute;top:-40px;font-size:18px;opacity:.45;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(105vh) rotate(360deg)}}
+.top{background:rgba(9,11,16,.96);border-bottom:3px solid #ffd000;padding:10px 14px;position:sticky;top:0;z-index:50}
+.chk{height:8px;background:repeating-linear-gradient(90deg,#ffd000 0 12px,#111 12px 24px);border-bottom:2px solid #ff7700}
+.w{max-width:1140px;margin:auto}
+.fl{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:900;font-size:15px;color:#fff}
+.logo img{width:38px;height:38px;border-radius:50%;border:2px solid #ffd000;object-fit:cover;flex-shrink:0}
+.logo span{color:#ffd000}
+.nav{display:flex;flex-wrap:wrap;gap:6px}
+.back{background:#1c2230;color:#ffd000;border:1.5px solid #ffd000;padding:6px 12px;border-radius:8px;font-size:11px;font-weight:800;display:inline-block;text-transform:uppercase}
+.ban{padding:36px 14px;text-align:center;border-bottom:3px solid #ffd000;background:rgba(11,14,20,.65)}
+.pill{display:inline-block;background:#29220a;border:1px solid #ffd000;color:#ffd000;font-size:11px;font-weight:800;padding:4px 12px;border-radius:99px;margin-bottom:10px}
+h1{font-size:25px;margin:0 0 8px;text-transform:uppercase;line-height:1.2}
+h1 span{color:#ffd000}
+.flt{margin-top:16px;display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
+.fb{background:rgba(22,27,41,.92);color:#e2e8f0;border:1.5px solid #475569;padding:7px 13px;border-radius:99px;font-weight:700;font-size:11px;cursor:pointer}
+.fb.act,.fb:hover{background:#ffd000;color:#111;border-color:#ffd000}
+.gr{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;padding:28px 14px 65px}
+.cd{background:rgba(22,27,41,.95);border:1px solid #35405c;border-top:4px solid #ffd000;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.im{height:170px;background:#1b2130;display:flex;align-items:center;justify-content:center;position:relative;color:#cbd5e1;font-size:12px;padding:28px 12px 12px;text-align:center}
+.im img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.te{position:absolute;top:8px;left:8px;background:#090b10;border:1px solid #ffd000;color:#ffd000;font-size:10px;font-weight:700;padding:3px 8px;border-radius:4px;z-index:2}
+.ts{position:absolute;top:8px;right:8px;background:#103322;border:1px solid #25d366;color:#5cf292;font-size:10px;font-weight:700;padding:3px 8px;border-radius:4px;z-index:2}
+.cb{padding:14px;flex:1;display:flex;flex-direction:column}
+.sr{color:#18dcff;font-size:11px;font-weight:700;text-transform:uppercase;margin-bottom:4px}
+.cb h3{margin:0 0 6px;font-size:16px}
+.cb p{margin:0 0 12px;color:#d5dce8;font-size:13px}
+.cf{margin-top:auto;padding-top:10px;border-top:1px solid #2f3952;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.pr{font-size:18px;font-weight:900;color:#ffd000}
+.btn{background:#ff2e3e;color:#fff;padding:8px 13px;border-radius:8px;font-size:12px;font-weight:800;text-transform:uppercase}
+footer{background:#090b10;text-align:center;padding:18px 14px 70px;color:#cbd5e1;font-size:12px}
+.wa{position:fixed;right:12px;bottom:12px;background:#25d366;color:#081c0f;font-weight:800;padding:10px 15px;border-radius:99px;font-size:12px;z-index:100;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+@media(min-width:768px){body{background-attachment:fixed}.logo{font-size:17px}.logo img{width:46px;height:46px}h1{font-size:29px}}
+</style>
+</head>
+<body>
+<div class="rain" id="rain"></div>
+<header class="top">
+  <div class="w fl">
+    <a href="index.html" class="logo"><img src="logo.jpeg" alt="HW Logo" onerror="cargarImg(this,'logo')"><span>SPECIAL EDITION</span> • HENRY WHEELS</a>
+    <div class="nav">
+      <a href="tienda.html" class="back" style="border-color:#18dcff;color:#18dcff">🛍️ Tienda</a>
+      <a href="index.html" class="back">← Inicio</a>
+    </div>
+  </div>
+</header>
+<div class="chk"></div>
+
+<section class="ban">
+  <span class="pill">🔥 COLECCIÓN VIP • PIEZAS EXCLUSIVAS DE VITRINA 🏁</span>
+  <h1>Catálogo <span>Special Edition</span></h1>
+  <p style="color:#e2e8f0;max-width:600px;margin:auto;font-size:14px">Ediciones limitadas, Premium con llantas de goma (Real Riders), autos de <strong>Toretto / Fast &amp; Furious</strong> y Super Treasure Hunt.</p>
+  <div class="flt">
+    <button class="fb act" onclick="filtrar('todos',this)">Todos</button>
+    <button class="fb" onclick="filtrar('ff',this)">Fast &amp; Furious</button>
+    <button class="fb" onclick="filtrar('premium',this)">Premium / Real Riders</button>
+    <button class="fb" onclick="filtrar('sth',this)">STH / Exclusivos</button>
+  </div>
+</section>
+
+<main class="w gr">
+  <div class="cd" data-cat="ff">
+    <div class="im"><span class="te">FAST &amp; FURIOUS</span><span class="ts">DISPONIBLE</span><img src="especial1.jpg" alt="R34" onerror="this.remove()"><span>🏎️ Sube especial1.jpg</span></div>
+    <div class="cb"><span class="sr">Fast &amp; Furious Premium</span><h3>Nissan Skyline GT-R (BNR34)</h3><p>Carrocería Metal/Metal • Llantas de goma Real Riders • Blíster sellado.</p><div class="cf"><span class="pr">$350</span><a onclick="irWA(1,'Hola, me interesa el Skyline BNR34 Special Edition')" class="btn">Apartar</a></div></div>
+  </div>
+  <div class="cd" data-cat="ff">
+    <div class="im"><span class="te">TORETTO EDITION</span><span class="ts">DISPONIBLE</span><img src="especial2.jpg" alt="Charger" onerror="this.remove()"><span>🔥 Sube especial2.jpg</span></div>
+    <div class="cb"><span class="sr">Fast &amp; Furious Edición Especial</span><h3>1970 Dodge Charger R/T</h3><p>Edición icónica de Toretto • Acabado negro brillante • Tarjeta impecable.</p><div class="cf"><span class="pr">$320</span><a onclick="irWA(1,'Hola, me interesa el 1970 Dodge Charger Special Edition')" class="btn">Apartar</a></div></div>
+  </div>
+  <div class="cd" data-cat="premium">
+    <div class="im"><span class="te">CAR CULTURE</span><span class="ts">DISPONIBLE</span><img src="especial3.jpg" alt="Supra" onerror="this.remove()"><span>⚡ Sube especial3.jpg</span></div>
+    <div class="cb"><span class="sr">Car Culture / Boulevard</span><h3>Toyota Supra MK4 Edición Especial</h3><p>Base metálica • Detalles de faros y emblemas • Llantas de goma.</p><div class="cf"><span class="pr">$340</span><a onclick="irWA(2,'Hola, me interesa el Toyota Supra MK4 Special Edition')" class="btn">Apartar</a></div></div>
+  </div>
+  <div class="cd" data-cat="sth">
+    <div class="im"><span class="te">SUPER TREASURE HUNT</span><span class="ts">PIEZA ÚNICA</span><img src="especial4.jpg" alt="STH" onerror="this.remove()"><span>💎 Sube especial4.jpg</span></div>
+    <div class="cb"><span class="sr">STH / Pintura Spectraflame</span><h3>Modelo Super Treasure Hunt</h3><p>Pintura Spectraflame • Llantas de goma • Incluye protector de blíster.</p><div class="cf"><span class="pr">$650</span><a onclick="irWA(2,'Hola, me interesa el Super Treasure Hunt')" class="btn">Apartar</a></div></div>
+  </div>
+</main>
+
+<div class="chk"></div>
+<footer><strong style="color:#ffd000">🏁 HENRY WHEELS • RÁPIDO Y FURIOSO</strong> • Catálogo Exclusivo Hot Wheels</footer>
+<a onclick="irWA(1,'Hola, vengo del catálogo Special Edition')" class="wa">WhatsApp</a>
+
+<script>
+const WA1="5215547361729";
+const WA2="5215662854502";
+function irWA(n,m){const num=n===2?WA2:WA1;window.open("https://wa.me/"+num+"?text="+encodeURIComponent(m),"_blank")}
+function cargarImg(img,base){
+  const n=(img.dataset.n||0)*1;
+  const exts=[base+'.jpg',base+'.png',base+'.jpeg.jpeg'];
+  if(n<exts.length){img.dataset.n=n+1;img.src=exts[n]}else{img.style.display='none'}
+}
+const r=document.getElementById('rain');
+for(let i=0;i<16;i++){const f=document.createElement('span');f.className='flag';f.textContent='🏁';f.style.left=(i*6)+'%';f.style.animationDuration=(5+(i%4))+'s';f.style.animationDelay=(i%3)+'s';r.appendChild(f)}
+function filtrar(c,b){document.querySelectorAll('.fb').forEach(x=>x.classList.remove('act'));b.classList.add('act');document.querySelectorAll('.cd').forEach(x=>{x.style.display=(c==='todos'||x.dataset.cat===c)?'flex':'none'})}
+</script>
+</body>
+</html>
